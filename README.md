@@ -1,6 +1,8 @@
-# Bangla AI Sales Call Agent (Prototype)
+# Bangla Voice Agent
 
-Local prototype by **Gazi Asif Imtiaz** for a Bangla-speaking AI sales assistant that:
+Bangla Voice Agent is a specialized AI assistant focused on the Bengali language. This project aims to bridge the gap in voice AI by combining advanced Speech-to-Text (STT) for Bengali dialects, a context-aware LLM for natural conversation, and high-fidelity Bengali Text-to-Speech (TTS) for a human-like voice response.
+
+This repository contains a local prototype by **Gazi Asif Imtiaz** for a Bangla-speaking AI sales assistant that:
 
 - understands Bangla speech (faster-whisper)
 - checks product `price` and `quantity` from SQLite
